@@ -79,7 +79,7 @@
     'lang.c2': 'Expert',
     'lang.c1': 'Autonome',
     'lang.b1': 'Intermédiaire',
-    'skills.software': 'Outils que j’utilise',
+    'skills.software': 'Outils',
     'skills.soft': 'Savoir-être',
     'soft.punctual': 'Ponctuel',
     'soft.adaptability': 'Adaptabilité',
