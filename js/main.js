@@ -13,7 +13,7 @@
   function showTheme(theme) {
     root.dataset.theme = theme;
     const other = theme === 'light' ? 'dark' : 'light';
-    if (themeMeta) themeMeta.content = theme === 'light' ? '#f6f8f9' : '#060b14';
+    if (themeMeta) themeMeta.content = theme === 'light' ? '#f7f3ec' : '#12100d';
     themeButtons.forEach((btn) => {
       // The button shows what you switch TO: a moon in light mode, a sun in dark mode.
       btn.querySelector('use').setAttribute('href', other === 'light' ? '#i-sun' : '#i-moon');
