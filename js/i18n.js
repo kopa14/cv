@@ -93,7 +93,7 @@
     'soft.analytical': 'Esprit d’analyse',
     'soft.selfcontrol': 'Maîtrise de soi',
     'soft.responsibility': 'Sens des responsabilités',
-    'cv.file': 'assets/Nicolas-Brants-CV-FR.pdf?v=20261205',
+    'cv.file': 'assets/Nicolas-Brants-CV-FR.pdf?v=20261205c',
     'software.ai': 'Outils d’IA',
 
     'projects.eyebrow': 'Temps forts',
@@ -144,6 +144,7 @@
     'x2.b1': 'Rendez-vous avec les dirigeants d’une dizaine de PME wallonnes (3 sur site, les autres en visio)',
     'x2.b2': 'Analyse de leurs points faibles, recommandations et rapports structurés',
     'x2.b3': 'Co-organisation de l’<strong>EU Cross-Border E-Commerce Forum 2025</strong>',
+    'x2.b4': 'Digitalisation d’un outil d’analyse de maturité e-commerce (CMM)',
     'x3.date': 'Oct. 2022',
     'x3.title': 'Mission commerciale export (projet étudiant)',
     'x3.b1': 'Coordination informelle d’une équipe d’étudiants, par prise d’initiative',
